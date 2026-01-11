@@ -1,0 +1,118 @@
+🚀 REGRESSION MODEL EVALUATION PIPELINE (FIXED)
+======================================================================
+   Instrument: US100 Long
+   Test Period: 2025-01-01 to 2025-12-31
+
+======================================================================
+📂 LOADING MODEL
+======================================================================
+   Model: LightGBM Regression Single Model
+   Trained: 2026-01-10T15:15:05.573018
+   Training Period: 2021-01-01 to 2024-12-31
+   Features: 41
+   Transform: asymmetric
+   Embargo: 5 days
+   ✅ Loaded 1 model(s)
+   ✅ Loaded imputation config
+
+======================================================================
+📂 LOADING TEST DATA
+======================================================================
+   Test Period: 2025-01-01 to 2025-12-31
+   Test samples: 3,079
+   Date range: 2025-01-02 09:13:00 to 2025-09-23 10:45:00
+
+======================================================================
+🔧 PREPARING TEST FEATURES
+======================================================================
+   Features prepared: 41
+
+======================================================================
+🎯 GENERATING PREDICTIONS
+======================================================================
+   Predictions generated: 3,079
+
+======================================================================
+📊 PREDICTION QUALITY METRICS
+======================================================================
+   RMSE: 1.538R
+   MAE: 1.210R
+   Correlation: 0.2325 (r² = 0.0541)
+   Mean Predicted E[R]: +0.055R
+   Mean Actual E[R]: +0.169R
+   Prediction Bias: -0.114R (67.5%)
+   ⚠️  WARNING: Bias > 0.1R - model calibration issue
+
+======================================================================
+🔍 THRESHOLD ANALYSIS
+======================================================================
+   Valid thresholds evaluated: 56
+
+   Top 5 Thresholds (by Adjusted Sharpe):
+    Threshold   Trades    TPD     E[R]   Sharpe   Hit%
+   ------------------------------------------------------------
+        1.015    193.0   1.03   +1.321    1.799  100.0
+        1.011    200.0   1.06   +1.330    1.792  100.0
+        1.008    218.0   1.16   +1.358    1.771  100.0
+        1.017    146.0   0.78   +1.370    1.764  100.0
+        1.017    131.0   0.70   +1.397    1.751  100.0
+
+   Saved: threshold_sweep_2025-01-01_2025-12-31.csv
+
+   ⚠️  Penalized 12 thresholds with hit rate > 90%
+
+======================================================================
+🎯 RECOMMENDED PRODUCTION THRESHOLD
+======================================================================
+   Threshold: +0.215R (predicted E[R])
+   Expected trades: 307
+   Trades per day: 1.63
+   Expected E[R]: +1.234R
+   Sharpe ratio: 1.002
+   Adjusted Sharpe: 1.002
+   Hit rate: 87.0%
+
+======================================================================
+📈 TAIL PERFORMANCE ANALYSIS
+======================================================================
+   Top Decile (top 10% predictions):
+      Trades: 308
+      Mean R: +1.227R
+      Hit rate: 86.7%
+      % R >= 1: 84.4%
+      % R >= 2: 25.6%
+
+   Bottom Decile (bottom 10% predictions):
+      Trades: 308
+      Mean R: +0.032R
+      Hit rate: 39.9%
+
+   Decile Spread (top - bottom): +1.195R
+   ✅ Good decile separation - model shows strong signal
+
+======================================================================
+📊 GENERATING DIAGNOSTIC PLOTS
+======================================================================
+
+   ✅ Plots saved: C:\Users\Administrator\Desktop\trading_system\training\outputs\Regression_Production_Fixed\us100_long\evaluation_diagnostics_2025-01-01_2025-12-31.png
+
+   Saved: evaluation_summary_2025-01-01_2025-12-31.json
+
+======================================================================
+🎯 DEPLOYMENT RECOMMENDATION
+======================================================================
+   ❌ Correlation: 0.233 (< 0.25, insufficient)
+   ⚠️  Bias: -0.114R (acceptable, but monitor)
+   ✅ Decile spread: +1.195R (>= 1.0R)
+   ⚠️  Threshold: Marginal quality
+   ✅ Expected R: +1.234R (>= 0.6R)
+
+   Final Score: 3.0/5
+
+   ⚠️  CONDITIONAL DEPLOY: Model is borderline
+      Suggested position size: 50% (reduced risk)
+      Issues to monitor: Insufficient correlation, Moderate bias
+
+======================================================================
+✅ EVALUATION COMPLETE
+======================================================================

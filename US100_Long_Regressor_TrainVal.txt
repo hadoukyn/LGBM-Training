@@ -1,0 +1,451 @@
+🚀 REGRESSION MODEL TRAINING PIPELINE (FIXED)
+======================================================================
+   Instrument: US100 Long
+   Training Period: 2021-01-01 to 2024-12-31
+   Output Directory: C:\Users\Administrator\Desktop\trading_system\training\outputs\Regression_Production_Fixed\us100_long
+   Model Type: Single Model
+   Embargo Period: 5 days
+
+======================================================================
+🚀 STARTING ENSEMBLE TRAINING
+======================================================================
+
+======================================================================
+📂 LOADING AND VALIDATING DATA
+======================================================================
+   Loaded: 22,205 samples from C:\Users\Administrator\Desktop\trading_system\training\US100_Training_Dataset_Long.xlsx
+
+   Dataset Statistics:
+      Date range: 2021-01-05 08:44:00 to 2025-09-23 10:45:00
+      Total samples: 22,205
+      Missing R values: 0
+
+   Realized R Distribution:
+      Mean: +0.154R
+      Median: -1.000R
+      Std: 1.553R
+      Min: -1.000R
+      Max: +3.000R
+
+   ✅ All sanity checks passed
+
+   Training Period: 2021-01-01 to 2024-12-31
+   Training samples: 19,113
+   Embargo period: 5 days
+
+   Feature Configuration:
+      Total features: 41
+      Categorical: 4
+      Numeric: 37
+
+   Target Statistics (Transformed):
+      Mean: +0.0008
+      Std: 1.0489
+      Min: -0.8333
+      Max: +1.7690
+
+   Sample Weight Statistics:
+      Mean: 1.923
+      Min: 0.721
+      Max: 2.500
+
+   Walk-Forward Splits: 35 folds
+
+======================================================================
+📊 WALK-FORWARD TRAINING (WITH EMBARGO)
+======================================================================
+
+   Fold 00:
+      Train: 2021-01-05 to 2022-01-05 (5,400 samples)
+      Embargo: 5 days
+      Val:   2022-01-10 to 2022-02-10 (393 samples)
+      Model: 1 | Median best_iter: 84
+      Val RMSE (transformed): 1.0295
+      Val MAE (R-space): 1.226R
+      Predicted E[R]: +0.091R | Actual: +0.261R
+      Pred>0 filter: 226 trades | E[R]=+0.337R | Hit=53.1%
+
+   Fold 01:
+      Train: 2021-01-05 to 2022-02-04 (5,803 samples)
+      Embargo: 5 days
+      Val:   2022-02-10 to 2022-03-09 (336 samples)
+      Model: 1 | Median best_iter: 137
+      Val RMSE (transformed): 0.9958
+      Val MAE (R-space): 1.188R
+      Predicted E[R]: +0.101R | Actual: +0.158R
+      Pred>0 filter: 206 trades | E[R]=+0.271R | Hit=49.0%
+
+   Fold 02:
+      Train: 2021-01-05 to 2022-03-04 (6,152 samples)
+      Embargo: 5 days
+      Val:   2022-03-10 to 2022-04-08 (380 samples)
+      Model: 1 | Median best_iter: 113
+      Val RMSE (transformed): 1.0242
+      Val MAE (R-space): 1.203R
+      Predicted E[R]: +0.086R | Actual: +0.249R
+      Pred>0 filter: 183 trades | E[R]=+0.367R | Hit=50.8%
+
+   Fold 03:
+      Train: 2021-01-05 to 2022-04-05 (6,509 samples)
+      Embargo: 6 days
+      Val:   2022-04-11 to 2022-05-09 (353 samples)
+      Model: 1 | Median best_iter: 248
+      Val RMSE (transformed): 0.9803
+      Val MAE (R-space): 1.149R
+      Predicted E[R]: +0.142R | Actual: +0.230R
+      Pred>0 filter: 214 trades | E[R]=+0.399R | Hit=56.1%
+
+   Fold 04:
+      Train: 2021-01-05 to 2022-05-04 (6,872 samples)
+      Embargo: 5 days
+      Val:   2022-05-10 to 2022-06-09 (390 samples)
+      Model: 1 | Median best_iter: 125
+      Val RMSE (transformed): 1.0015
+      Val MAE (R-space): 1.189R
+      Predicted E[R]: +0.096R | Actual: +0.171R
+      Pred>0 filter: 207 trades | E[R]=+0.228R | Hit=47.3%
+
+   Fold 05:
+      Train: 2021-01-05 to 2022-06-03 (7,252 samples)
+      Embargo: 6 days
+      Val:   2022-06-10 to 2022-07-08 (358 samples)
+      Model: 1 | Median best_iter: 234
+      Val RMSE (transformed): 1.0055
+      Val MAE (R-space): 1.209R
+      Predicted E[R]: +0.099R | Actual: +0.174R
+      Pred>0 filter: 200 trades | E[R]=+0.435R | Hit=52.0%
+
+   Fold 06:
+      Train: 2021-01-05 to 2022-07-04 (7,609 samples)
+      Embargo: 6 days
+      Val:   2022-07-11 to 2022-08-10 (339 samples)
+      Model: 1 | Median best_iter: 106
+      Val RMSE (transformed): 1.0159
+      Val MAE (R-space): 1.195R
+      Predicted E[R]: +0.041R | Actual: +0.139R
+      Pred>0 filter: 157 trades | E[R]=+0.222R | Hit=49.0%
+
+   Fold 07:
+      Train: 2021-01-05 to 2022-08-05 (7,965 samples)
+      Embargo: 5 days
+      Val:   2022-08-10 to 2022-09-09 (351 samples)
+      Model: 1 | Median best_iter: 120
+      Val RMSE (transformed): 0.9806
+      Val MAE (R-space): 1.147R
+      Predicted E[R]: +0.026R | Actual: -0.014R
+      Pred>0 filter: 150 trades | E[R]=+0.077R | Hit=42.7%
+
+   Fold 08:
+      Train: 2021-01-05 to 2022-09-02 (8,290 samples)
+      Embargo: 9 days
+      Val:   2022-09-12 to 2022-10-10 (285 samples)
+      Model: 1 | Median best_iter: 82
+      Val RMSE (transformed): 1.0177
+      Val MAE (R-space): 1.195R
+      Predicted E[R]: +0.093R | Actual: +0.189R
+      Pred>0 filter: 148 trades | E[R]=+0.346R | Hit=52.7%
+
+   Fold 09:
+      Train: 2021-01-05 to 2022-10-04 (8,595 samples)
+      Embargo: 5 days
+      Val:   2022-10-10 to 2022-11-10 (366 samples)
+      Model: 1 | Median best_iter: 177
+      Val RMSE (transformed): 0.9702
+      Val MAE (R-space): 1.154R
+      Predicted E[R]: +0.108R | Actual: +0.116R
+      Pred>0 filter: 200 trades | E[R]=+0.286R | Hit=48.5%
+
+   Fold 10:
+      Train: 2021-01-05 to 2022-11-04 (8,958 samples)
+      Embargo: 5 days
+      Val:   2022-11-10 to 2022-12-09 (352 samples)
+      Model: 1 | Median best_iter: 83
+      Val RMSE (transformed): 1.0112
+      Val MAE (R-space): 1.192R
+      Predicted E[R]: +0.054R | Actual: +0.150R
+      Pred>0 filter: 173 trades | E[R]=+0.301R | Hit=50.9%
+
+   Fold 11:
+      Train: 2021-01-05 to 2022-12-05 (9,300 samples)
+      Embargo: 6 days
+      Val:   2022-12-12 to 2023-01-10 (308 samples)
+      Model: 1 | Median best_iter: 109
+      Val RMSE (transformed): 1.0059
+      Val MAE (R-space): 1.183R
+      Predicted E[R]: +0.070R | Actual: +0.214R
+      Pred>0 filter: 147 trades | E[R]=+0.242R | Hit=49.0%
+
+   Fold 12:
+      Train: 2021-01-05 to 2023-01-04 (9,622 samples)
+      Embargo: 5 days
+      Val:   2023-01-10 to 2023-02-10 (405 samples)
+      Model: 1 | Median best_iter: 46
+      Val RMSE (transformed): 1.0681
+      Val MAE (R-space): 1.309R
+      Predicted E[R]: +0.032R | Actual: +0.188R
+      Pred>0 filter: 213 trades | E[R]=+0.223R | Hit=44.1%
+
+   Fold 13:
+      Train: 2021-01-05 to 2023-02-03 (10,000 samples)
+      Embargo: 6 days
+      Val:   2023-02-10 to 2023-03-10 (350 samples)
+      Model: 1 | Median best_iter: 93
+      Val RMSE (transformed): 0.9828
+      Val MAE (R-space): 1.144R
+      Predicted E[R]: +0.036R | Actual: +0.001R
+      Pred>0 filter: 176 trades | E[R]=+0.042R | Hit=44.3%
+
+   Fold 14:
+      Train: 2021-01-05 to 2023-03-03 (10,353 samples)
+      Embargo: 6 days
+      Val:   2023-03-10 to 2023-04-07 (407 samples)
+      Model: 1 | Median best_iter: 129
+      Val RMSE (transformed): 1.0545
+      Val MAE (R-space): 1.279R
+      Predicted E[R]: +0.033R | Actual: +0.198R
+      Pred>0 filter: 182 trades | E[R]=+0.466R | Hit=50.0%
+
+   Fold 15:
+      Train: 2021-01-05 to 2023-04-04 (10,782 samples)
+      Embargo: 5 days
+      Val:   2023-04-10 to 2023-05-09 (442 samples)
+      Model: 1 | Median best_iter: 108
+      Val RMSE (transformed): 0.9684
+      Val MAE (R-space): 1.121R
+      Predicted E[R]: +0.030R | Actual: +0.053R
+      Pred>0 filter: 175 trades | E[R]=+0.197R | Hit=48.6%
+
+   Fold 16:
+      Train: 2021-01-05 to 2023-05-04 (11,217 samples)
+      Embargo: 5 days
+      Val:   2023-05-10 to 2023-06-09 (480 samples)
+      Model: 1 | Median best_iter: 57
+      Val RMSE (transformed): 1.0007
+      Val MAE (R-space): 1.177R
+      Predicted E[R]: +0.030R | Actual: +0.078R
+      Pred>0 filter: 211 trades | E[R]=+0.029R | Hit=43.1%
+
+   Fold 17:
+      Train: 2021-01-05 to 2023-06-02 (11,654 samples)
+      Embargo: 9 days
+      Val:   2023-06-12 to 2023-07-10 (398 samples)
+      Model: 1 | Median best_iter: 67
+      Val RMSE (transformed): 0.9940
+      Val MAE (R-space): 1.160R
+      Predicted E[R]: +0.015R | Actual: +0.026R
+      Pred>0 filter: 125 trades | E[R]=+0.189R | Hit=45.6%
+
+   Fold 18:
+      Train: 2021-01-05 to 2023-07-03 (12,085 samples)
+      Embargo: 6 days
+      Val:   2023-07-10 to 2023-08-09 (457 samples)
+      Model: 1 | Median best_iter: 81
+      Val RMSE (transformed): 1.0311
+      Val MAE (R-space): 1.222R
+      Predicted E[R]: +0.040R | Actual: +0.235R
+      Pred>0 filter: 188 trades | E[R]=+0.479R | Hit=53.2%
+
+   Fold 19:
+      Train: 2021-01-05 to 2023-08-04 (12,556 samples)
+      Embargo: 5 days
+      Val:   2023-08-10 to 2023-09-08 (383 samples)
+      Model: 1 | Median best_iter: 81
+      Val RMSE (transformed): 1.0170
+      Val MAE (R-space): 1.206R
+      Predicted E[R]: +0.010R | Actual: +0.179R
+      Pred>0 filter: 123 trades | E[R]=+0.484R | Hit=57.7%
+
+   Fold 20:
+      Train: 2021-01-05 to 2023-09-05 (12,916 samples)
+      Embargo: 6 days
+      Val:   2023-09-11 to 2023-10-10 (340 samples)
+      Model: 1 | Median best_iter: 98
+      Val RMSE (transformed): 1.0084
+      Val MAE (R-space): 1.195R
+      Predicted E[R]: +0.034R | Actual: +0.214R
+      Pred>0 filter: 132 trades | E[R]=+0.424R | Hit=57.6%
+
+   Fold 21:
+      Train: 2021-01-05 to 2023-10-05 (13,285 samples)
+      Embargo: 5 days
+      Val:   2023-10-10 to 2023-11-10 (433 samples)
+      Model: 1 | Median best_iter: 113
+      Val RMSE (transformed): 1.0230
+      Val MAE (R-space): 1.211R
+      Predicted E[R]: +0.039R | Actual: +0.225R
+      Pred>0 filter: 195 trades | E[R]=+0.377R | Hit=51.8%
+
+   Fold 22:
+      Train: 2021-01-05 to 2023-11-03 (13,698 samples)
+      Embargo: 6 days
+      Val:   2023-11-10 to 2023-12-08 (377 samples)
+      Model: 1 | Median best_iter: 53
+      Val RMSE (transformed): 1.0410
+      Val MAE (R-space): 1.259R
+      Predicted E[R]: +0.019R | Actual: +0.102R
+      Pred>0 filter: 176 trades | E[R]=+0.139R | Hit=41.5%
+
+   Fold 23:
+      Train: 2021-01-05 to 2023-12-04 (14,067 samples)
+      Embargo: 6 days
+      Val:   2023-12-11 to 2024-01-10 (388 samples)
+      Model: 1 | Median best_iter: 222
+      Val RMSE (transformed): 1.0746
+      Val MAE (R-space): 1.316R
+      Predicted E[R]: -0.007R | Actual: +0.300R
+      Pred>0 filter: 151 trades | E[R]=+0.475R | Hit=49.7%
+
+   Fold 24:
+      Train: 2021-01-05 to 2024-01-04 (14,479 samples)
+      Embargo: 5 days
+      Val:   2024-01-10 to 2024-02-09 (441 samples)
+      Model: 1 | Median best_iter: 66
+      Val RMSE (transformed): 0.9886
+      Val MAE (R-space): 1.141R
+      Predicted E[R]: +0.031R | Actual: +0.091R
+      Pred>0 filter: 210 trades | E[R]=+0.102R | Hit=44.3%
+
+   Fold 25:
+      Train: 2021-01-05 to 2024-02-05 (14,872 samples)
+      Embargo: 7 days
+      Val:   2024-02-12 to 2024-03-08 (411 samples)
+      Model: 1 | Median best_iter: 103
+      Val RMSE (transformed): 1.0083
+      Val MAE (R-space): 1.193R
+      Predicted E[R]: +0.033R | Actual: +0.128R
+      Pred>0 filter: 199 trades | E[R]=+0.268R | Hit=49.2%
+
+   Fold 26:
+      Train: 2021-01-05 to 2024-03-05 (15,302 samples)
+      Embargo: 6 days
+      Val:   2024-03-11 to 2024-04-09 (374 samples)
+      Model: 1 | Median best_iter: 131
+      Val RMSE (transformed): 0.9831
+      Val MAE (R-space): 1.160R
+      Predicted E[R]: +0.022R | Actual: +0.036R
+      Pred>0 filter: 164 trades | E[R]=+0.210R | Hit=47.0%
+
+   Fold 27:
+      Train: 2021-01-05 to 2024-04-05 (15,709 samples)
+      Embargo: 5 days
+      Val:   2024-04-10 to 2024-05-09 (390 samples)
+      Model: 1 | Median best_iter: 113
+      Val RMSE (transformed): 0.9758
+      Val MAE (R-space): 1.122R
+      Predicted E[R]: +0.025R | Actual: +0.062R
+      Pred>0 filter: 160 trades | E[R]=+0.164R | Hit=48.8%
+
+   Fold 28:
+      Train: 2021-01-05 to 2024-05-03 (16,067 samples)
+      Embargo: 6 days
+      Val:   2024-05-10 to 2024-06-10 (374 samples)
+      Model: 1 | Median best_iter: 147
+      Val RMSE (transformed): 0.9836
+      Val MAE (R-space): 1.132R
+      Predicted E[R]: -0.013R | Actual: +0.059R
+      Pred>0 filter: 150 trades | E[R]=+0.163R | Hit=50.0%
+
+   Fold 29:
+      Train: 2021-01-05 to 2024-06-04 (16,471 samples)
+      Embargo: 5 days
+      Val:   2024-06-10 to 2024-07-10 (440 samples)
+      Model: 1 | Median best_iter: 91
+      Val RMSE (transformed): 0.9880
+      Val MAE (R-space): 1.148R
+      Predicted E[R]: +0.019R | Actual: +0.109R
+      Pred>0 filter: 165 trades | E[R]=+0.299R | Hit=53.3%
+
+   Fold 30:
+      Train: 2021-01-05 to 2024-07-05 (16,903 samples)
+      Embargo: 5 days
+      Val:   2024-07-10 to 2024-08-09 (373 samples)
+      Model: 1 | Median best_iter: 202
+      Val RMSE (transformed): 1.0148
+      Val MAE (R-space): 1.216R
+      Predicted E[R]: +0.106R | Actual: +0.294R
+      Pred>0 filter: 186 trades | E[R]=+0.463R | Hit=53.8%
+
+   Fold 31:
+      Train: 2021-01-05 to 2024-08-02 (17,271 samples)
+      Embargo: 9 days
+      Val:   2024-08-12 to 2024-09-09 (375 samples)
+      Model: 1 | Median best_iter: 57
+      Val RMSE (transformed): 1.0133
+      Val MAE (R-space): 1.200R
+      Predicted E[R]: +0.049R | Actual: +0.171R
+      Pred>0 filter: 189 trades | E[R]=+0.327R | Hit=51.9%
+
+   Fold 32:
+      Train: 2021-01-05 to 2024-09-04 (17,666 samples)
+      Embargo: 5 days
+      Val:   2024-09-10 to 2024-10-10 (363 samples)
+      Model: 1 | Median best_iter: 85
+      Val RMSE (transformed): 0.9974
+      Val MAE (R-space): 1.171R
+      Predicted E[R]: +0.066R | Actual: +0.061R
+      Pred>0 filter: 174 trades | E[R]=+0.192R | Hit=46.0%
+
+   Fold 33:
+      Train: 2021-01-05 to 2024-10-04 (18,021 samples)
+      Embargo: 5 days
+      Val:   2024-10-10 to 2024-11-08 (392 samples)
+      Model: 1 | Median best_iter: 81
+      Val RMSE (transformed): 1.0366
+      Val MAE (R-space): 1.228R
+      Predicted E[R]: +0.021R | Actual: +0.214R
+      Pred>0 filter: 165 trades | E[R]=+0.204R | Hit=49.1%
+
+   Fold 34:
+      Train: 2021-01-05 to 2024-11-05 (18,396 samples)
+      Embargo: 6 days
+      Val:   2024-11-11 to 2024-12-09 (392 samples)
+      Model: 1 | Median best_iter: 68
+      Val RMSE (transformed): 0.9992
+      Val MAE (R-space): 1.166R
+      Predicted E[R]: +0.045R | Actual: +0.146R
+      Pred>0 filter: 176 trades | E[R]=+0.097R | Hit=46.6%
+
+======================================================================
+📈 OOS VALIDATION SUMMARY
+======================================================================
+   Total OOS samples: 13,396
+   RMSE: 1.519R
+   MAE: 1.192R
+   Correlation: 0.1929
+   Predicted E[R]: +0.048R
+   Actual E[R]: +0.148R
+   Prediction bias: -0.100R
+
+======================================================================
+🔧 FINAL TRAINING ON FULL DATASET
+======================================================================
+   Median best iteration across folds: 103
+   Final boosting rounds: 113
+      Model: Trained 113 rounds
+
+======================================================================
+💾 SAVING MODEL ARTIFACTS
+======================================================================
+   Saved: model.txt
+   Saved: model_metadata.json
+   Saved: imputation_config.json
+   Saved: oos_predictions.csv
+   Saved: feature_importance.csv
+
+   Top 10 Features:
+      stop_vs_atr_ratio             :    49217.2
+      stop_vs_swing_range_ratio     :     4855.0
+      H1_RSI_14                     :     4358.7
+      reversal_speed                :     4085.6
+      dist_to_prev_day_low_pct      :     3784.1
+      H1_ADX_15                     :     3520.2
+      recent_range_vs_atr           :     3493.8
+      atr_14                        :     3483.8
+      session_progress              :     3427.5
+      confirmation_close_vs_swing2_extreme:     3343.8
+
+   ✅ All artifacts saved to: C:\Users\Administrator\Desktop\trading_system\training\outputs\Regression_Production_Fixed\us100_long
+
+======================================================================
+✅ TRAINING COMPLETE
+======================================================================

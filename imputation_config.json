@@ -1,0 +1,166 @@
+{
+  "Session": {
+    "type": "mode",
+    "value": 1
+  },
+  "Setup_Type": {
+    "type": "mode",
+    "value": 1
+  },
+  "dist_to_asia_high_pct": {
+    "type": "median",
+    "value": -0.1363240629434585
+  },
+  "dist_to_asia_low_pct": {
+    "type": "median",
+    "value": 0.1678642928600311
+  },
+  "dist_to_asia_midpoint_pct": {
+    "type": "median",
+    "value": 0.0176006462424993
+  },
+  "dist_to_prev_day_high_pct": {
+    "type": "median",
+    "value": -0.5036067366600037
+  },
+  "dist_to_prev_day_low_pct": {
+    "type": "median",
+    "value": 0.7492234110832214
+  },
+  "session_range_position": {
+    "type": "median",
+    "value": 0.4272311329841614
+  },
+  "dist_from_session_open_pct": {
+    "type": "median",
+    "value": -0.0113826356828212
+  },
+  "atr_14": {
+    "type": "median",
+    "value": 0.0300227645784616
+  },
+  "stop_vs_atr_ratio": {
+    "type": "median",
+    "value": 1.28385055065155
+  },
+  "atr_vs_h1_atr_ratio": {
+    "type": "median",
+    "value": 1.032086491584778
+  },
+  "recent_range_vs_atr": {
+    "type": "median",
+    "value": 7.5939040184021
+  },
+  "atr_slope_5bar": {
+    "type": "median",
+    "value": 0.0129799135029315
+  },
+  "ema_90_slope": {
+    "type": "median",
+    "value": -0.4819446504116058
+  },
+  "adx_45": {
+    "type": "median",
+    "value": 0.1503874659538269
+  },
+  "H1_RSI_14": {
+    "type": "median",
+    "value": 0.5274085402488708
+  },
+  "rsi_trend_confirmation": {
+    "type": "median",
+    "value": -0.0633186697959899
+  },
+  "momentum_divergence_magnitude": {
+    "type": "median",
+    "value": 0.0
+  },
+  "setup_vs_ema90_alignment": {
+    "type": "mode",
+    "value": -1
+  },
+  "price_vs_momentum_divergence": {
+    "type": "median",
+    "value": 0.0
+  },
+  "swing_diff_vs_atr": {
+    "type": "median",
+    "value": 0.4453195929527282
+  },
+  "time_diff_normalized": {
+    "type": "median",
+    "value": 0.0266666673123836
+  },
+  "body_strength_ratio": {
+    "type": "median",
+    "value": 0.0527251176536083
+  },
+  "confirmation_direction_strength": {
+    "type": "median",
+    "value": 0.0527251176536083
+  },
+  "upper_wick_pct": {
+    "type": "median",
+    "value": 0.2103004306554794
+  },
+  "lower_wick_pct": {
+    "type": "median",
+    "value": 0.2139384150505066
+  },
+  "confirmation_body_vs_swing2_body": {
+    "type": "median",
+    "value": 0.9080541729927064
+  },
+  "confirmation_close_vs_swing2_extreme": {
+    "type": "median",
+    "value": 0.8826240301132202
+  },
+  "session_progress": {
+    "type": "median",
+    "value": 0.3666666746139526
+  },
+  "stop_vs_swing_range_ratio": {
+    "type": "median",
+    "value": 2.63095235824585
+  },
+  "distance_to_session_extreme_atr": {
+    "type": "median",
+    "value": 2.126965284347534
+  },
+  "break_depth_normalized": {
+    "type": "median",
+    "value": 0.4453195929527282
+  },
+  "H1_ADX_15": {
+    "type": "median",
+    "value": 0.2926702201366424
+  },
+  "H1_Dist_From_Last_High_Pct": {
+    "type": "median",
+    "value": -0.165685087442398
+  },
+  "H1_Dist_From_Last_Low_Pct": {
+    "type": "median",
+    "value": 0.1800484806299209
+  },
+  "h1_trend_vs_setup_direction": {
+    "type": "mode",
+    "value": 1
+  },
+  "dist_to_nearest_h1_swing_pct": {
+    "type": "median",
+    "value": -0.0002240274334326
+  },
+  "swing2_wick_rejection": {
+    "type": "median",
+    "value": 0.3586956560611725
+  },
+  "reversal_speed": {
+    "type": "median",
+    "value": 2.051621437072754
+  },
+  "swing2_momentum_aligned": {
+    "type": "median",
+    "value": 0.0527251176536083
+  }
+}

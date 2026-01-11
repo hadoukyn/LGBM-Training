@@ -1,0 +1,33 @@
+{
+  "test_period": "2025-01-01 to 2025-12-31",
+  "test_samples": 3079,
+  "model_type": "LightGBM Regression Single Model",
+  "transform_type": "asymmetric",
+  "embargo_days": 5,
+  "metrics": {
+    "rmse": 1.538495429097513,
+    "mae": 1.2104544729823015,
+    "correlation": 0.23250733895617584,
+    "r_squared": 0.05405966266848204,
+    "mean_predicted_r": 0.05499874578660977,
+    "mean_actual_r": 0.1692217108842053,
+    "prediction_bias": -0.11422296509759552,
+    "bias_pct": 67.4990014583624
+  },
+  "recommended_threshold": {
+    "threshold": 0.2148968010624207,
+    "n_trades": 307,
+    "trades_per_day": 1.6329787234042554,
+    "expected_r": 1.2338944895162984,
+    "sharpe": 1.0017977199074044,
+    "sharpe_adjusted": 1.0017977199074044,
+    "hit_rate": 0.8697068403908795,
+    "status": "OK"
+  },
+  "tail_performance": {
+    "top_decile_mean_r": 1.2266415853295571,
+    "top_decile_hit_rate": 0.8668831168831169,
+    "bottom_decile_mean_r": 0.0315147678499653,
+    "decile_spread": 1.195126817479592
+  }
+}
